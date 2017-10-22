@@ -1,4 +1,5 @@
 # 简介
 消息管理模块包括三个SM服务，根据配置的字段信息，解析、生成和发送消息；
-1. 消息生成服务，将表中相关字段根据配置生成二进制的消息体，存储到目的表；
-2. 将表中的字段信息生成xml格式的消息，发送给目的端；来源表中必须包含字段childip（目的端地址）、childport（目的端端口）；
+1. 消息生成服务com.cvicse.way.msg.mgr.service.GenerateMsgBusiness，将表中相关字段根据配置生成二进制的消息体，存储到目的表；
+2. 消息发送服务com.cvicse.way.msg.mgr.service.SendSocketBusiness，将表中的字段信息生成xml格式的消息，发送给目的端；来源表中必须包含字段childip（目的端地址）、childport（目的端端口）；
+* 消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，根据配置信息解析表中的二进制大字段信息；存储到目的表中（目的表可以多个）；
