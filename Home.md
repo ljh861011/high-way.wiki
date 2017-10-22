@@ -1,1 +1,1 @@
-Welcome to the high-way wiki!
+1. 站消息管理模块way-msg-mgr部署
