@@ -7,6 +7,8 @@
 1. 配置配置文件，包括msgtypeDict.ini、colDict.ini、personColDict.ini；
 2. 将上述配置好的配置文件放到way-msg-mgr-0.0.1.jar中；
 3. 将way-msg-mgr-0.0.1.jar放到SM平台的lib-biz目录下；
-> 访问SM管理界面，配置服务
+>
+***
+ 访问SM管理界面，配置服务
 
 
