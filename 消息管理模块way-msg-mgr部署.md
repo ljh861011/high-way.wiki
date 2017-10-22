@@ -12,4 +12,5 @@
    > **注意：** （1）来源表中必须包含的字段：msgtype（消息种类）、msgid（消息ID，主键）；（2）在msgtypeDict.ini配置配置的目的表中必须包含msg（消息体字段）；
    * 消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，配置参数， 格式为：来源表表名；
    > **注意：** （1）来源表中必须包含的字段：msgtype（消息种类）、msgid（消息ID，主键），msg（消息体字段）；
+   消息发送服务com.cvicse.way.msg.mgr.service.SendSocketBusiness，配置参数，格式为：来源表表名,来源表主键字段（联合主键，使用|分隔）
 
