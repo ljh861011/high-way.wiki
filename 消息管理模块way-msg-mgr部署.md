@@ -10,5 +10,6 @@
 4. 访问SM管理界面，配置服务
    * 消息生成服务com.cvicse.way.msg.mgr.service.GenerateMsgBusiness，配置参数，格式为：来源表表名[，系统参数插件]；
    > **注意：** （1）来源表中必须包含的字段：msgtype（消息种类）、msgid（消息ID，主键）；（2）在msgtypeDict.ini配置配置的目的表中必须包含msg（消息体字段）；
-
+   消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，配置参数， 格式为：来源表表名；
+   > **注意：** （1）来源表中必须包含的字段：msgtype（消息种类）、msgid（消息ID，主键），msg（消息体字段）；
 
