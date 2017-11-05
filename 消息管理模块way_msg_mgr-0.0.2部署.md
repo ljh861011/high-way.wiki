@@ -15,7 +15,7 @@
     **4.1.** 消息生成服务com.cvicse.way.msg.mgr.service.GenerateMsgBusiness，配置参数，格式为：来源表表名,**来源表主键字段名**,[,系统参数插件]；     
      **注意：**      
     （1）来源表的"消息种类字"段名称不为"msgtype"时，需要在"colDict.ini"文件中将源表中的“消息种类字段”的colNewName配置成msgtype   
-    （2）在"msgtypeDict.ini"配置的目的表中如果不包含"msg（消息体字段）"，则在colDict.ini文件中将对应的字段的colNewName配置成msg； 
+    （2）在"msgtypeDict.ini"配置的“目的表”中如果不包含"msg（消息体字段名）"，则在colDict.ini文件中将msg字段的colNewName配置成“目的表”的对应字段； 
  
      **4.2.**  消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，配置参数， 格式为：来源表表名,**来源表主键字段名；**     
      **注意：**    
