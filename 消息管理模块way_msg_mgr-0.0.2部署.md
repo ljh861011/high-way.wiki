@@ -4,7 +4,7 @@
 1. 消息生成服务com.cvicse.way.msg.mgr.service.GenerateMsgBusiness，将表中相关字段根据配置生成二进制的消息体，存储到目的表；
 2. 消息发送服务com.cvicse.way.msg.mgr.service.SendSocketBusiness，将表中的字段信息生成xml格式的消息，发送给目的端；来源表中必须包含字段childip（目的端地址）、childport（目的端端口）；
 3. 消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，根据配置信息解析表中的二进制大字段信息；存储到目的表中（目的表可以多个）；
-#变更说明
+# 变更说明
 1. 支持变长字段的配置
 2. 支持字段名转换
 # 部署
