@@ -18,7 +18,6 @@
     （2）在"msgtypeDict.ini"配置的目的表中如果不包含"msg（消息体字段）"，则colDict.ini文件中将对应的字段的colNewName配置成msg； 
  
      **4.2.**  消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，配置参数， 格式为：来源表表名,**来源表主键字段名** 
-     
      **注意：**    
     （1）来源表的"消息种类字"段名称不为"msgtype"时，需要在"colDict.ini"文件中将源表中的消息种类字段的colNewName配置成msgtype ;来源表的"消息体字段"名称不为"msg"时，需要在"colDict.ini"文件中将源表中的"消息体字段"的colNewName配置成msg；
      
