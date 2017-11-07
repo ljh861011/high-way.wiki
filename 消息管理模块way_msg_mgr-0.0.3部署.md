@@ -5,7 +5,7 @@
 2. 消息发送服务com.cvicse.way.msg.mgr.service.SendSocketBusiness，将表中的字段信息生成xml格式的消息，发送给目的端；来源表中必须包含字段childip（目的端地址）、childport（目的端端口）；
 3. 消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，根据配置信息解析表中的二进制大字段信息；存储到目的表中（目的表可以多个）；
 # 变更说明
-1. 服务参数配置的内容，转移到refpk中，由来源表的触发器负责将源表表名和主键字段名插入到refpk的值中
+1. 服务参数配置的内容，转移到refpk中，由来源表的触发器负责将源表表名和主键字段名插入到refpk中
 # 部署
 1. 配置配置文件，包括msgtypeDict.ini、colDict.ini、personColDict.ini，详细配置说明见“车道消息处理模块”；
 2. 将上述配置好的配置文件放到way-msg-mgr-0.0.3.jar中；
