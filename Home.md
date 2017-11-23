@@ -2,3 +2,4 @@
 2. [消息管理模块way_msg_mgr-0.0.2部署](https://github.com/ljh861011/high-way/wiki/%E6%B6%88%E6%81%AF%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97way_msg_mgr-0.0.2%E9%83%A8%E7%BD%B2)
 3. [消息管理模块way_msg_mgr-0.0.3部署](https://github.com/ljh861011/high-way/wiki/%E6%B6%88%E6%81%AF%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97way_msg_mgr-0.0.3%E9%83%A8%E7%BD%B2)
 4. [消息管理模块way_msg_mgr-0.0.3.1部署](https://github.com/ljh861011/high-way/wiki/%E6%B6%88%E6%81%AF%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97way_msg_mgr-0.0.3.1%E9%83%A8%E7%BD%B2)
+5. [消息管理模块way_msg_mgr-0.0.4部署](https://github.com/ljh861011/high-way/wiki/%E6%B6%88%E6%81%AF%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97way_msg_mgr-0.0.3.1%E9%83%A8%E7%BD%B2)
