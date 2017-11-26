@@ -19,7 +19,8 @@
 4. 访问SM管理界面，配置服务:     
     **4.1.** 消息生成服务com.cvicse.way.msg.mgr.service.GenerateMsgBusiness，，**refpk**的格式为：来源表表名,来源表主键字段名,主键的值；     
      **注意：**      
-    （1）来源表的"消息种类字"段名称不为"msgtype"时，需要在"colDict.ini"文件中将源表中的“消息种类字段”的colNewName配置成msgtype，并且在msgtypeDict.ini文件中配置消息种类094的bit字段中包含该字段；   
+    （1）来源表的"消息种类字"段名称不为"msgtype"时，需要在"colDict.ini"文件中将源表中的“消息种类字段”的colNewName配置成msgtype，并且在msgtypeDict.ini文件中配置消息种类094的bit字段中包含该字段；     
+    （2）目的表中需要包含字段msg
      **4.2.**  消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，**refpk**的格式为：来源表表名,来源表主键字段名,主键字段值；     
      **注意：**    
     （1）来源表的"消息种类字"段名称不为"msgtype"时，需要在"colDict.ini"文件中将源表中的消息种类字段的colNewName配置成msgtype ，并且在msgtypeDict.ini文件中配置消息种类094的bit字段中包含该字段; 
