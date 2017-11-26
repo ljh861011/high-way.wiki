@@ -6,7 +6,7 @@
 3. 消息解析服务com.cvicse.way.msg.mgr.service.ParseMsgBusiness，根据配置信息解析表中的二进制大字段信息；存储到目的表中（目的表可以多个）；
 # 变更说明
 1. colDict.ini文件去除dataSrc属性；
-2. colDict.ini文件中的colNewName支持多个字段，使用逗号隔开；
+2. colDict.ini文件中的colNewName支持多个字段，使用冒号:隔开；
 3. 新增字段类型nint，代表无符号整形数据；
 4. 增加配置文件control.ini,用于配置系统控制参数；
 5. 增加内置消息种类097和096；097用于配置消息map中增加的系统控制参数；096用于配置tradeId的组成；
